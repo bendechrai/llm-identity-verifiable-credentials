@@ -6,12 +6,12 @@
     <title>
       Building Identity into LLM Workflows with Verifiable Credentials
     </title>
-    <link rel="stylesheet" href="node_modules/reveal.js/dist/reset.css" />
-    <link rel="stylesheet" href="node_modules/reveal.js/dist/reveal.css" />
-    <link rel="stylesheet" href="node_modules/reveal.js/dist/theme/black.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css" />
     <link
       rel="stylesheet"
-      href="node_modules/reveal.js/plugin/highlight/monokai.css"
+      href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/highlight/monokai.css"
     />
     <link
       rel="stylesheet"
@@ -19,7 +19,7 @@
     />
     <style>
       .slides {
-        width: 80% !important;
+        width: 70% !important;
       }
       .slides .left-20 {
         width: 20vw !important;
@@ -161,7 +161,7 @@
           data-background-opacity="0.3"
           data-background-size="cover"
         >
-          <h1>Building Identity into LLM Workflows</h1>
+          <h1>Building Identity<br/>into LLM Workflows</h1>
           <h3>with Verifiable Credentials</h3>
           <p style="margin-top: 2em">Ben Dechrai</p>
           <aside class="notes">60-minute version with live demo</aside>
@@ -1203,7 +1203,7 @@ Tools available:
           </aside>
         </section>
 
-        <section>
+        <section data-transition="slide-in fade-out">
           <h3>The Standard OAuth Flow</h3>
           <!-- prettier-ignore -->
           <div class="mermaid">
@@ -1227,7 +1227,7 @@ Tools available:
           </aside>
         </section>
 
-        <section>
+        <section data-transition="fade-in slide-out">
           <h3>Now Add an LLM</h3>
           <!-- prettier-ignore -->
           <div class="mermaid">
@@ -1271,7 +1271,7 @@ Tools available:
         <!-- Demo Act 1: JWT-Only (the problem, live) -->
         <!-- ============================================== -->
 
-        <section>
+        <section data-transition="slide-in fade-out">
           <h3 style="margin-bottom: 0.3em">
             Act 1: Alice's Screen — Approve $5,000
           </h3>
@@ -1288,7 +1288,7 @@ Tools available:
           </aside>
         </section>
 
-        <section>
+        <section data-transition="fade-in slide-out">
           <h3 style="margin-bottom: 0.3em">
             Act 1: Attacker's Screen — Approve $9,999
           </h3>
@@ -2221,7 +2221,7 @@ Tools available:
           </aside>
         </section>
 
-        <section>
+        <section data-transition="slide-in fade-out">
           <h3>The Players</h3>
           <!-- prettier-ignore -->
           <div class="mermaid" style="font-size: 0.45em">
@@ -2255,7 +2255,7 @@ Tools available:
           </aside>
         </section>
 
-        <section>
+        <section data-transition="fade-in slide-out">
           <h3>The Players</h3>
           <!-- prettier-ignore -->
           <div class="mermaid" style="font-size: 0.45em">
@@ -2356,7 +2356,7 @@ Tools available:
           </aside>
         </section>
 
-        <section>
+        <section data-transition="slide-in fade-out">
           <h3 style="margin-bottom: 0.3em">
             Act 2: Alice's Screen — Approve $5,000
           </h3>
@@ -2375,7 +2375,7 @@ Tools available:
           </aside>
         </section>
 
-        <section>
+        <section data-transition="fade-in slide-out">
           <h3 style="margin-bottom: 0.3em">
             Act 2: Attacker's Screen — Stolen JWT
           </h3>
@@ -2567,9 +2567,9 @@ Tools available:
         </section>
       </div>
     </div>
-    <script src="node_modules/reveal.js/dist/reveal.js"></script>
-    <script src="node_modules/reveal.js/plugin/highlight/highlight.js"></script>
-    <script src="node_modules/reveal.js/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
     <script>
       mermaid.initialize({

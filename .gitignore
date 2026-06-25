@@ -37,3 +37,6 @@ promptfoo-eval/eval-report.html
 promptfoo-eval/multi-turn-report.html
 promptfoo-eval/redteam-report.html
 src/demo-ui/eval-results.json
+
+# Keep the source conversation transcript local only (manipulation walkthrough)
+original-conversation.md
