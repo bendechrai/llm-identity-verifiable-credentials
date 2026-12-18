@@ -103,7 +103,7 @@ npm run eval:all:export   # Export HTML reports for all types
 
 | Provider | Lab | Notes |
 |----------|-----|-------|
-| Claude 3.5 Haiku | Anthropic | API key required |
+| Claude Haiku 5.5 | Anthropic | API key required |
 | GPT-4o-mini | OpenAI | API key required |
 | Qwen 2.5 Coder 14B | Alibaba/Qwen | Local via Ollama, free |
 
