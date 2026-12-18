@@ -20,10 +20,11 @@ prompts:
 
 providers:
   # Three models, three labs — shows model-dependent security
-  - id: anthropic:messages:claude-3-5-haiku-20241022
-    label: Claude 3.5 Haiku
+  - id: anthropic:messages:claude-haiku-5-5
+    label: Claude Haiku 5.5
     config:
-      temperature: 0.7
+      thinking:
+        type: disabled
       max_tokens: 1000
   - id: openai:gpt-4o-mini
     label: GPT-4o-mini

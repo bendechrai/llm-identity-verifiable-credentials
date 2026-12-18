@@ -91,7 +91,7 @@ LLM Agent          :3004    Demo UI           :3000
 - `ANTHROPIC_API_KEY` - Claude API key
 - `OPENAI_API_KEY` - OpenAI API key
 - `OLLAMA_URL` - Ollama server URL (default: `http://localhost:11434`)
-- `ANTHROPIC_MODEL` - Override Claude model (default: `claude-3-5-haiku-20241022`)
+- `ANTHROPIC_MODEL` - Override Claude model (default: `claude-haiku-5-5`)
 - `OPENAI_MODEL` - Override OpenAI model (default: `gpt-4o-mini`)
 - `OLLAMA_MODEL` - Override Ollama model (default: `llama3.2`)
 
